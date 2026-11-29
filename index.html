@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Выкуп с 1688 и доставка из Китая в РБ — ChinaBuyer.by</title>
+<title>Выкуп с 1688, Poizon, Pinduoduo и доставка из Китая в РБ — ChinaBuyer.by</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:#f1f5f9;color:#0f172a;line-height:1.5}
@@ -11,11 +11,12 @@ body{font-family:Arial,sans-serif;background:#f1f5f9;color:#0f172a;line-height:1
 header{background:#0f172a;color:#fff;padding:14px 0}
 .h-in{display:flex;justify-content:space-between;align-items:center}
 .logo{font-size:20px;font-weight:800}.logo span{color:#fbbf24}
-.btn{background:#f59e0b;color:#0f172a;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:8px;display:inline-block;border:none;cursor:pointer;font-size:15px}
+.btn{background:#f59e0b;color:#0f172a;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;display:inline-block;border:none;cursor:pointer;font-size:15px;text-align:center}
 .btn:hover{background:#fbbf24}
+.btn-sec{background:#e2e8f0;color:#0f172a;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px;display:inline-block;border:none;cursor:pointer;font-size:14px;text-align:center}
 .hero{background:#1e293b;color:#fff;padding:40px 0 60px;text-align:center}
 .hero h1{font-size:28px;margin-bottom:14px}.hero h1 span{color:#fbbf24}
-.hero p{color:#cbd5e1;max-width:650px;margin:0 auto 24px}
+.hero p{color:#cbd5e1;max-width:680px;margin:0 auto 24px}
 .calc{background:#fff;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.1);margin:-35px auto 40px;overflow:hidden;border:1px solid #cbd5e1}
 .c-head{background:#0f172a;color:#fff;padding:18px 22px}
 .c-body{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;padding:22px}
@@ -32,28 +33,34 @@ footer{background:#0f172a;color:#94a3b8;text-align:center;padding:22px;font-size
 </style>
 </head>
 <body>
-<header><div class="c h-in"><div class="logo">ChinaBuyer<span>.by</span></div><a href="https://t.me" target="_blank" class="btn">Написать в Telegram</a></div></header>
+<header><div class="c h-in"><div class="logo">ChinaBuyer<span>.by</span></div><a href="tg://resolve?domain=fclanesra" class="btn">Telegram: @fclanesra</a></div></header>
 
 <section class="hero"><div class="c">
-<h1>Выкуп с 1688 и доставка в Беларусь <span>с проверкой брака и документами</span></h1>
-<p>Ищем прямые фабрики в Китае, проверяем товар на складе до отправки и привозим в Минск по безналу на р/с ИП.</p>
+<h1>Выкуп с 1688, Poizon и Pinduoduo <span>с доставкой в Беларусь и документами</span></h1>
+<p>Выкупаем опт с фабрик 1688, выгодные партии с Pinduoduo и оригинальные бренды с Poizon (Dewu). Проверяем на складе в КНР и привозим в Минск по безналу на р/с ИП.</p>
 <a href="#calc" class="btn">Рассчитать стоимость</a>
 </div></section>
 
 <div id="calc" class="c"><div class="calc">
-<div class="c-head"><h2>Калькулятор закупки и доставки из Китая</h2></div>
+<div class="c-head"><h2>Калькулятор выкупа и доставки из Китая</h2></div>
 <div class="c-body">
 <div>
-<div class="fg"><label>1. Категория товара</label>
+<div class="fg"><label>1. Площадка для выкупа</label>
+<select id="plat" onchange="calc()">
+<option value="1688 (опт с фабрик)">1688 — опт напрямую с фабрик</option>
+<option value="Poizon / Dewu (оригиналы)">Poizon (Dewu) — оригинальная обувь и одежда</option>
+<option value="Pinduoduo (мелкий опт/розница)">Pinduoduo — выгодные цены и мелкие партии</option>
+</select></div>
+<div class="fg"><label>2. Категория товара</label>
 <select id="cat" onchange="calc()">
 <option value="3.2">Хозтовары, пластик, дом (3.2 $/кг)</option>
 <option value="3.8">Одежда, текстиль, аксессуары (3.8 $/кг)</option>
 <option value="4.2">Обувь, сумки, кожгалантерея (4.2 $/кг)</option>
 <option value="4.5">Электроника, гаджеты, авто (4.5 $/кг)</option>
 </select></div>
-<div class="fg"><label>2. Стоимость партии в Китае ($)</label><input type="number" id="pr" value="1000" oninput="calc()"></div>
-<div class="fg"><label>3. Вес груза (кг)</label><input type="number" id="wt" value="80" oninput="calc()"></div>
-<div class="fg"><label>4. Скорость доставки</label>
+<div class="fg"><label>3. Стоимость партии в Китае ($)</label><input type="number" id="pr" value="1000" oninput="calc()"></div>
+<div class="fg"><label>4. Вес груза (кг)</label><input type="number" id="wt" value="80" oninput="calc()"></div>
+<div class="fg"><label>5. Скорость доставки</label>
 <select id="sp" onchange="calc()">
 <option value="1">Авто Стандарт (22–30 дней)</option>
 <option value="1.45">Экспресс Авто (14–18 дней)</option>
@@ -70,17 +77,19 @@ footer{background:#0f172a;color:#94a3b8;text-align:center;padding:22px;font-size
 <div class="line"><span>Проверка и маркировка:</span><strong id="r4">15 $</strong></div>
 <div class="tot"><span>Итого:</span><span id="rt">1341 $</span></div>
 <div style="font-size:13px;color:#475569;margin-bottom:14px">За 1 кг в Минске: <strong id="rk">16.76 $</strong></div>
-<input type="text" id="prod" oninput="calc()" placeholder="Какой товар планируете везти?" style="margin-bottom:10px">
-<a id="tg" href="https://t.me" target="_blank" class="btn" style="width:100%;text-align:center">Получить точный расчет в Telegram</a>
+<input type="text" id="prod" oninput="calc()" placeholder="Ссылка или название товара?" style="margin-bottom:10px">
+<a id="tg" href="tg://resolve?domain=fclanesra" class="btn" style="width:100%;margin-bottom:8px">Открыть чат в Telegram</a>
+<button onclick="copyCalc()" id="copyBtn" class="btn-sec" style="width:100%">Скопировать расчет для отправки</button>
+<p style="font-size:12px;color:#64748b;text-align:center;margin-top:8px">Прямой контакт в Telegram / Viber: <strong>@fclanesra</strong></p>
 </div>
 </div>
 </div></div>
 
 <div class="c">
 <div class="adv">
-<div class="card"><h3>1. Торг с фабриками 1688</h3><p>Находим производителя и снижаем цену закупки на 10–20%, перекрывая нашу комиссию.</p></div>
-<div class="card"><h3>2. Проверка брака в КНР</h3><p>Проверяем товар на складе до отправки в РБ. Брак возвращаем фабрике на месте.</p></div>
-<div class="card"><h3>3. Белая оплата на р/с ИП</h3><p>Договор поручения в BYN и закрывающие документы для продажи на WB и Ozon.</p></div>
+<div class="card"><h3>1. Выкуп с 1688, Poizon и Pinduoduo</h3><p>Торгуемся с фабриками на 1688, находим лучшие цены на Pinduoduo и выкупаем оригинальные бренды на Poizon.</p></div>
+<div class="card"><h3>2. Проверка брака и оригинала</h3><p>Проверяем товар на складе до отправки в РБ, сверяем размеры, штрихкоды и пломбы подлинности Poizon.</p></div>
+<div class="card"><h3>3. Белая оплата на р/с ИП</h3><p>Договор поручения в BYN и закрывающие документы для продажи на WB, Ozon и в магазинах.</p></div>
 </div>
 </div>
 
@@ -90,7 +99,9 @@ footer{background:#0f172a;color:#94a3b8;text-align:center;padding:22px;font-size
 </footer>
 
 <script>
+let currentText = "";
 function calc(){
+let pl=document.getElementById('plat').value;
 let r=parseFloat(document.getElementById('cat').value);
 let p=parseFloat(document.getElementById('pr').value)||0;
 let w=parseFloat(document.getElementById('wt').value)||0;
@@ -110,8 +121,13 @@ document.getElementById('r4').innerText=Math.round(sv)+' $';
 document.getElementById('rt').innerText=Math.round(tot)+' $';
 document.getElementById('rk').innerText=(w>0?(tot/w).toFixed(2):0)+' $';
 let prd=document.getElementById('prod').value||'Не указан';
-let txt=`Здравствуйте! Расчет с сайта:\nТовар: ${prd}\nЗакуп: ${p} $\nВес: ${w} кг\nИтого: ${Math.round(tot)} $\nНужен точный расчет!`;
-document.getElementById('tg').href='https://t.me?text='+encodeURIComponent(txt);
+currentText=`Здравствуйте! Расчет с сайта:\nПлощадка: ${pl}\nТовар: ${prd}\nЗакуп: ${p} $\nВес: ${w} кг\nИтого: ${Math.round(tot)} $\nНужен точный расчет!`;
+document.getElementById('tg').href='tg://resolve?domain=fclanesra&text='+encodeURIComponent(currentText);
+}
+function copyCalc(){
+navigator.clipboard.writeText(currentText);
+document.getElementById('copyBtn').innerText='Скопировано! Отправьте @fclanesra';
+setTimeout(()=>{document.getElementById('copyBtn').innerText='Скопировать расчет для отправки';},3000);
 }
 calc();
 </script>
